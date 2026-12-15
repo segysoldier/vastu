@@ -8,7 +8,9 @@ Videos open on YouTube.
 | File | What it holds |
 |---|---|
 | `data.js` | All text: services, courses, fees, reviews, products. Edit this to change content. |
-| `app.js` | Pages, scroll animation, compass, booking window |
+| `app.js` | Pages, service panels, booking window |
+| `house.js` | The 3D house on the home page |
+| `vendor/` | three.js r160 (MIT licence), used by `house.js` |
 | `logic.js` | Rules only: time slots, phone check, birth number, WhatsApp message |
 | `styles.css` | Colours (top of the file), type, layout, phone view |
 | `img/` | Photos from the current site, converted to WebP |
