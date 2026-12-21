@@ -1,0 +1,5 @@
+:HL["/vastu/preview/_next/static/css/7be7e92ff712fc5d.css","style"]
+:HL["/vastu/preview/_next/static/css/d93f9cc480c99af6.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"founders","h":96,"c":"$Q2"}]]
+0:{"b":"U8LvL_7P03lhxt415-sF9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

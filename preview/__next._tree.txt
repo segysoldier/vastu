@@ -1,0 +1,8 @@
+:HL["/vastu/preview/_next/static/css/7be7e92ff712fc5d.css","style"]
+:HL["/vastu/preview/_next/static/css/73ed63f513ec4be6.css","style"]
+:HL["/vastu/preview/logo.webp","image"]
+:HL["/vastu/preview/founders.webp","image"]
+:HL["/vastu/preview/rooms-0.webp","image"]
+:HL["/vastu/preview/services/1.webp","image"]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"U8LvL_7P03lhxt415-sF9","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
