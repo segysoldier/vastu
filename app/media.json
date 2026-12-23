@@ -1,0 +1,138 @@
+{
+  "channel": "https://www.youtube.com/channel/UCk7uViD9PjmpydBXKuBDyoQ",
+  "photos": [
+    {
+      "id": 7,
+      "page": 9,
+      "caption": "A bouquet for a guest at the event"
+    },
+    {
+      "id": 51,
+      "page": 10,
+      "caption": "A candid moment with the founders"
+    },
+    {
+      "id": 14,
+      "page": 9,
+      "caption": "Sharing the stage at an award ceremony"
+    },
+    {
+      "id": 83,
+      "page": 9,
+      "caption": "A presentation with a special guest"
+    },
+    {
+      "id": 117,
+      "page": 10,
+      "caption": "A keepsake from the event"
+    },
+    {
+      "id": 28,
+      "page": 11,
+      "caption": "A group selfie with the founders"
+    },
+    {
+      "id": 84,
+      "page": 11,
+      "caption": "A plaque presented at the event"
+    },
+    {
+      "id": 52,
+      "page": 11,
+      "caption": "Together under the stage lights"
+    }
+  ],
+  "videos": [
+    {
+      "id": "0x958qCAi6g",
+      "title": "Meet Niisshu and Punit Jain",
+      "group": "Our practice",
+      "duration": "6:24",
+      "date": "2020-02-04"
+    },
+    {
+      "id": "O5quNloVYSc",
+      "title": "Vaastu tips for your home",
+      "group": "Guidance",
+      "duration": "2:42",
+      "date": "2018-04-23"
+    },
+    {
+      "id": "pi0TT1XXlVY",
+      "title": "Vaastu for your business",
+      "group": "Guidance",
+      "duration": "8:32",
+      "date": "2018-05-01"
+    },
+    {
+      "id": "Gp4ch4W5ZWc",
+      "title": "Tarot with Niisshu Jain",
+      "group": "Guidance",
+      "duration": "23:30",
+      "date": "2020-03-23"
+    },
+    {
+      "id": "Dq6JG-ab0wI",
+      "title": "Astrology and Vaastu",
+      "group": "Guidance",
+      "duration": "23:32",
+      "date": "2017-12-09"
+    },
+    {
+      "id": "PSXuWxIcvvY",
+      "title": "A traditional view of wellbeing",
+      "group": "Guidance",
+      "duration": "4:32",
+      "date": "2018-04-16"
+    },
+    {
+      "id": "2wo6L6iHel0",
+      "title": "Babeeta Sexsena shares her experience",
+      "group": "Client voices",
+      "duration": "1:45",
+      "date": "2020-03-23"
+    },
+    {
+      "id": "ZxVlftL950M",
+      "title": "Feedback from the practice",
+      "group": "Client voices",
+      "duration": "2:01",
+      "date": "2020-06-25"
+    },
+    {
+      "id": "vg_f1Aulj1A",
+      "title": "A client on working with the team",
+      "group": "Client voices",
+      "duration": "0:51",
+      "date": "2020-03-23"
+    },
+    {
+      "id": "WWK5Jh6Cc2Q",
+      "title": "A client’s experience in two minutes",
+      "group": "Client voices",
+      "duration": "2:14",
+      "date": "2019-07-27"
+    },
+    {
+      "id": "zVGbjjvb8tM",
+      "title": "Client reflections · 59 seconds",
+      "group": "Client voices",
+      "duration": "0:59",
+      "date": "2019-07-27"
+    },
+    {
+      "id": "UuU3lNTpUXg",
+      "title": "Client reflections · 45 seconds",
+      "group": "Client voices",
+      "duration": "0:45",
+      "date": "2019-07-27"
+    },
+    {
+      "id": "6ny4RVjz1Lw",
+      "title": "Client reflections · 48 seconds",
+      "group": "Client voices",
+      "duration": "0:48",
+      "date": "2019-07-27"
+    }
+  ]
+}

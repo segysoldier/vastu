@@ -1,0 +1,83 @@
+[
+  {
+    "name": "founders-375",
+    "metrics": {
+      "lcp": 584,
+      "cls": 0.0004570259732906242,
+      "interaction": 152
+    },
+    "passed": true
+  },
+  {
+    "name": "founders-768",
+    "metrics": {
+      "lcp": 820,
+      "cls": 0.006786437666354081,
+      "interaction": 144
+    },
+    "passed": true
+  },
+  {
+    "name": "founders-1440",
+    "metrics": {
+      "lcp": 832,
+      "cls": 0.002946633688722745,
+      "interaction": 128
+    },
+    "passed": true
+  },
+  {
+    "name": "visit-375",
+    "metrics": {
+      "lcp": 460,
+      "cls": 0.0829572150501104,
+      "interaction": 112
+    },
+    "passed": true
+  },
+  {
+    "name": "visit-1440",
+    "metrics": {
+      "lcp": 520,
+      "cls": 0.014861130524390597,
+      "interaction": 112
+    },
+    "passed": true
+  },
+  {
+    "name": "visit-768",
+    "metrics": {
+      "lcp": 556,
+      "cls": 0.04238226357847452,
+      "interaction": 96
+    },
+    "passed": true
+  },
+  {
+    "name": "explore-768",
+    "metrics": {
+      "lcp": 620,
+      "cls": 0.013473474731047949,
+      "interaction": 112
+    },
+    "passed": true
+  },
+  {
+    "name": "explore-375",
+    "metrics": {
+      "lcp": 516,
+      "cls": 0.00013575159552524932,
+      "interaction": 136
+    },
+    "passed": true
+  },
+  {
+    "name": "explore-1440",
+    "metrics": {
+      "lcp": 528,
+      "cls": 0.0022287297544450247,
+      "interaction": 152
+    },
+    "passed": true
+  }
+]

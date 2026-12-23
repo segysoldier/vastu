@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en-IN" class="no-js">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New website strategy and three prototypes | Vaastu For Happy Life</title>
+<meta name="description" content="Business model, competitor lessons, the new lead strategy and three working prototypes for Vaastu For Happy Life.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#143d36">
+<link rel="icon" href="img/logo.webp">
+<link rel="stylesheet" href="shared/base.css">
+<style>
+  body{background:var(--ivory)}
+  .top{padding:34px 0 0}
+  .top .wrap{display:flex;align-items:center;gap:18px;justify-content:space-between;flex-wrap:wrap}
+  .top img{height:54px;width:auto;border-radius:10px}
+  .top .stamp{font:500 13.5px/1.4 var(--sans);color:var(--muted)}
+  .hero{padding:70px 0 40px;position:relative;overflow:hidden}
+  .hero .grid{display:grid;grid-template-columns:1.25fr .75fr;gap:50px;align-items:center}
+  .hero h1{font-size:clamp(44px,6.4vw,92px);color:var(--green)}
+  .hero h1 em{color:var(--maroon)}
+  .hero .lede{margin-top:22px}
+  .hero .cmp{width:min(340px,80%);margin-inline:auto;filter:drop-shadow(0 30px 40px rgba(60,40,10,.25))}
+  .jump{display:flex;gap:10px;flex-wrap:wrap;margin-top:30px}
+  .jump a{padding:10px 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font:500 14.5px var(--sans);background:#fff}
+  .jump a:hover{border-color:var(--gold)}
+  section.block{padding:80px 0;border-top:1px solid var(--line)}
+  .block h2{color:var(--green);margin:14px 0 18px}
+  .block h2 em{color:var(--maroon)}
+  .two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .cards{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:34px}
+  .card{background:#fff;border-radius:var(--radius);padding:24px;box-shadow:0 18px 40px -30px rgba(30,25,21,.5);border:1px solid var(--line)}
+  .card h3{font-size:25px;color:var(--green);margin-bottom:8px}
+  .card p{font-size:15.5px;color:var(--muted)}
+  .card .tag{display:inline-block;font:600 11.5px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass);margin-bottom:12px}
+  .leaks{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+  .leaks li{display:grid;grid-template-columns:28px 1fr;gap:12px;padding:16px 18px;background:#fff;border-radius:14px;border:1px solid var(--line);font-size:15.5px}
+  .leaks li::before{content:"";width:22px;height:22px;border-radius:50%;background:#fbe3e3 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M6 6l8 8M14 6l-8 8' stroke='%23b3262d' stroke-width='2.2' stroke-linecap='round'/%3E%3C/svg%3E") center/14px no-repeat;margin-top:1px}
+  .leaks b{display:block;font-weight:600}
+  .leaks span{color:var(--muted)}
+  .table-wrap{overflow-x:auto;margin-top:30px;border-radius:var(--radius);border:1px solid var(--line);background:#fff}
+  table{border-collapse:collapse;width:100%;min-width:860px;font-size:15px}
+  th,td{text-align:left;vertical-align:top;padding:16px 18px;border-bottom:1px solid var(--line)}
+  thead th{font:600 12px/1.3 var(--sans);letter-spacing:.12em;text-transform:uppercase;color:var(--brass);background:var(--paper)}
+  tbody tr:last-child td{border-bottom:0}
+  td:first-child{font-weight:600;white-space:nowrap}
+  td:first-child a{text-decoration:none;border-bottom:1px solid var(--gold)}
+  td.take{color:var(--green);font-weight:500}
+  .src{margin-top:12px;font-size:13px;color:var(--muted)}
+  .pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+  .pillar{position:relative;padding:28px 24px 24px;border-radius:var(--radius);background:var(--green);color:#fff;overflow:hidden}
+  .pillar::after{content:attr(data-n);position:absolute;right:16px;top:6px;font:600 72px/1 var(--serif);color:rgba(231,201,131,.18)}
+  .pillar h3{font-size:26px;color:#f0d79c;margin-bottom:10px}
+  .pillar p{font-size:15.5px;color:rgba(255,255,255,.82)}
+  .kec{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+  .kec span{padding:10px 18px;border-radius:999px;font:600 15px var(--sans)}
+  .kec .k{background:#e3f1ea;color:#14532d}.kec .e{background:#fbf0d9;color:#7a5410}.kec .c{background:#f8e1e7;color:var(--maroon)}
+  .ladder{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:34px;counter-reset:step}
+  .ladder li{list-style:none;position:relative;padding:22px 20px 0;border-top:3px solid var(--gold)}
+  .ladder li::before{counter-increment:step;content:counter(step);position:absolute;top:-17px;left:18px;width:32px;height:32px;border-radius:50%;background:var(--gold);color:#2a1a08;display:grid;place-items:center;font:700 14px var(--sans)}
+  .ladder b{display:block;font:600 22px/1.15 var(--serif);color:var(--green);margin:6px 0}
+  .ladder span{font-size:15px;color:var(--muted)}
+  .ladder{padding:0}
+  .protos{display:grid;gap:26px;margin-top:40px}
+  .proto{display:grid;grid-template-columns:1.05fr 1fr;gap:0;border-radius:24px;overflow:hidden;background:#fff;border:1px solid var(--line);box-shadow:0 30px 60px -40px rgba(30,25,21,.55);text-decoration:none;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .proto:hover{transform:translateY(-4px);box-shadow:0 40px 70px -40px rgba(30,25,21,.6)}
+  .proto .shot{position:relative;min-height:340px;overflow:hidden;background:#111}
+  .proto .shot img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.6s var(--ease)}
+  .proto:hover .shot img{transform:scale(1.05)}
+  .proto .shot .num{position:absolute;left:20px;top:16px;font:600 64px/1 var(--serif);color:#fff;text-shadow:0 6px 24px rgba(0,0,0,.45)}
+  .proto .body{padding:34px 34px 30px;display:flex;flex-direction:column;gap:14px}
+  .proto h3{font-size:clamp(28px,2.8vw,38px);color:var(--green)}
+  .proto .for{font:600 12px/1.3 var(--sans);letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+  .proto dl{display:grid;grid-template-columns:120px 1fr;gap:8px 14px;margin:0;font-size:15px}
+  .proto dt{font-weight:600}
+  .proto dd{margin:0;color:var(--muted)}
+  .proto .open{margin-top:auto;align-self:flex-start}
+  .p1 .shot img{object-position:50% 12%}
+  .p1 .shot{background:#170a0f}.p2 .shot{background:#0e2238}.p3 .shot{background:#0f3a35}
+  .confirm{columns:2;column-gap:40px;margin:26px 0 0;padding-left:20px}
+  .confirm li{break-inside:avoid;margin-bottom:10px}
+  .note{margin-top:26px;padding:18px 20px;border-radius:14px;background:var(--paper);font-size:15px}
+  .foot{border-top:1px solid var(--line)}
+  @media (max-width:980px){
+    .hero .grid,.two{grid-template-columns:1fr}
+    .hero .cmp{width:220px;margin:0}
+    .cards{grid-template-columns:repeat(2,1fr)}
+    .pillars{grid-template-columns:1fr}
+    .ladder{grid-template-columns:repeat(2,1fr);row-gap:40px}
+    .proto{grid-template-columns:1fr}
+    .proto .shot{min-height:240px}
+    .confirm{columns:1}
+  }
+  @media (max-width:560px){
+    .cards,.ladder{grid-template-columns:1fr}
+    .proto .body{padding:24px 20px}
+    .proto dl{grid-template-columns:1fr;gap:2px}
+    .proto dd{margin-bottom:8px}
+    section.block{padding:60px 0}
+  }
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap">
+    <img src="img/logo.webp" width="85" height="54" alt="Vaastu For Happy Life">
+    <span class="stamp">Website strategy · prototypes for discussion · 22 Dec 2026</span>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap grid">
+    <div>
+      <span class="kicker" data-reveal>A new website for Vaastu For Happy Life</span>
+      <h1 data-split>From a brochure to a <em>pre-sales consultant.</em></h1>
+      <p class="lede" data-reveal style="--d:.2s">Clients who spend lakhs on a consultation decide on trust. The new site has to show proof, explain the method calmly, and make one next step easy: a WhatsApp message or a call to the Jains.</p>
+      <nav class="jump" aria-label="On this page" data-reveal style="--d:.3s">
+        <a href="#model">Business model</a><a href="#today">The site today</a><a href="#rivals">Competitors</a><a href="#strategy">New strategy</a><a href="#prototypes">Three prototypes</a><a href="#confirm">To confirm</a>
+      </nav>
+    </div>
+    <div class="cmp" data-compass data-label="VAASTU" aria-hidden="true" data-reveal style="--d:.3s"></div>
+  </div>
+</section>
+
+<!-- Business model -->
+<section class="block" id="model">
+  <div class="wrap">
+    <span class="kicker" data-reveal>1 · How the business earns</span>
+    <h2 data-split>One trusted couple, <em>four ways in.</em></h2>
+    <p class="lede" data-reveal>Dr. Niisshu Jain and Acharya Punit J Jain have run the practice from West Mukherjee Nagar, Delhi, since 2004. Every service leads back to the same thing: people trusting the two of them personally.</p>
+    <div class="cards">
+      <article class="card" data-reveal><span class="tag">Biggest deals</span><h3>Vaastu consultations</h3><p>Site visits for homes, offices, showrooms and factories, plus corporate work. This is where projects reach lakhs. Their approach: work with what is already built, without demolition where possible.</p></article>
+      <article class="card" data-reveal style="--d:.08s"><span class="tag">Repeat and referral</span><h3>Personal readings</h3><p>Astrology, numerology, tarot, and mobile number and watch numerology. Smaller fees, but they build trust and often lead to a home or business visit.</p></article>
+      <article class="card" data-reveal style="--d:.16s"><span class="tag">Teaching</span><h3>Courses and classes</h3><p>Vaastu, numerology and tarot courses and workshops. These are paid, and students also send referrals.</p></article>
+      <article class="card" data-reveal style="--d:.24s"><span class="tag">Where leads come from</span><h3>Referrals, Google, WhatsApp</h3><p>Leads mostly come from word of mouth and Google, and the conversation then moves to WhatsApp or a call. The website's job is to make that first message happen sooner.</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- Today -->
+<section class="block" id="today">
+  <div class="wrap two">
+    <div>
+      <span class="kicker" data-reveal>2 · What the live site loses</span>
+      <h2 data-split>Good work, <em>hidden behind a tired site.</em></h2>
+      <p class="lede" data-reveal>I checked vaastuforhappylife.com on 22 Dec 2026. The proof is real (site-visit photos, client logos, reviews, an award, press), but small mistakes make a premium visitor doubt it.</p>
+    </div>
+    <ul class="leaks">
+      <li data-reveal><div><b>Old placeholders still show</b><span>"Upcoming Event Name Here" with 2020 dates, and Angel Reading marked "Coming Soon".</span></div></li>
+      <li data-reveal><div><b>Broken characters</b><span>Text such as "Itâ€™s" makes the site look neglected.</span></div></li>
+      <li data-reveal><div><b>Counters nobody can check</b><span>"999 clients" and "1000 awards" read as made up, and premium buyers notice.</span></div></li>
+      <li data-reveal><div><b>Cut-off service text and no single next step</b><span>Visitors scan, get lost, and leave without messaging.</span></div></li>
+      <li data-reveal><div><b>Bank details on a public page</b><span>A risk, and it puts price before trust. The new site shows no prices.</span></div></li>
+    </ul>
+  </div>
+</section>
+
+<!-- Competitors -->
+<section class="block" id="rivals">
+  <div class="wrap">
+    <span class="kicker" data-reveal>3 · What competitors do better</span>
+    <h2 data-split>They don't know more. <em>They show it better.</em></h2>
+    <p class="lede" data-reveal>Each one below wins on one clear thing. The right column is what we borrow, adapted to a premium, personal practice.</p>
+    <div class="table-wrap" data-reveal>
+      <table>
+        <thead><tr><th>Competitor</th><th>What they do better</th><th>What we take</th></tr></thead>
+        <tbody>
+          <tr><td><a href="https://www.mahavastu.com/" rel="noopener" target="_blank">MahaVastu</a></td><td>Clear product pillars (advice, designer styling, courses, remedies) and a network of certified experts. Visitors understand the offer quickly.</td><td class="take">Group everything into a few clear paths with one next step each.</td></tr>
+          <tr><td><a href="https://www.appliedvastu.com/" rel="noopener" target="_blank">AppliedVastu</a></td><td>A named step-by-step method, a "no structural change" promise, a free first WhatsApp chat, engineering credibility, an app and live classes.</td><td class="take">A named method (Keep · Enhance · Correct), "without demolition where possible" and a free first discussion.</td></tr>
+          <tr><td><a href="https://ridhibahl.com/" rel="noopener" target="_blank">Ridhi Bahl</a></td><td>A founder story, a strong felicitation, a "brands working with me" wall, press and regular topic videos.</td><td class="take">Lead with the Jains as people, plus the client logo wall, press cuttings and the award plaque.</td></tr>
+          <tr><td><a href="https://astrologerdrpoojabhatia.com/consultations/vastu/" rel="noopener" target="_blank">Dr Pooja Bhatia</a></td><td>WhatsApp booking that asks for property type, size and city up front, and a plan review without demolition.</td><td class="take">Short forms that ask only what the call needs: name, mobile, property, city, best time.</td></tr>
+          <tr><td><a href="https://ishasinhal.com/new-home/" rel="noopener" target="_blank">Isha Sinhal</a></td><td>Vaastu shown as practical room design, stage by stage.</td><td class="take">Show real rooms and real visits, with the change explained on the photo.</td></tr>
+          <tr><td><a href="https://vastuvya.com/" rel="noopener" target="_blank">VASTUVYA</a></td><td>A Delhi rival mixing Vaastu and astrology, with an online slot, WhatsApp, a factory guide and FAQs.</td><td class="take">A business and factory page, and the one-on-one reading as an easy first step.</td></tr>
+          <tr><td><a href="https://www.numericcvaastu.com/consultations/wristwatch-analysis" rel="noopener" target="_blank">NumericcVaastu</a> · <a href="https://shikhaverma.com/services/mobile-number-numerology" rel="noopener" target="_blank">Shikha Verma</a></td><td>Small, curious hooks: watch and mobile number numerology, calculators and reports.</td><td class="take">A try-it tool on the page (mobile digits, watch) that ends in a WhatsApp question.</td></tr>
+          <tr><td><a href="https://live.appliedvastu.com/" rel="noopener" target="_blank">AppliedVastu classroom</a> · <a href="https://www.livspace.com/in/magazine/vastu-friendly-homes-designed-by-livspace" rel="noopener" target="_blank">Livspace</a></td><td>Scheduled case-based classes that collect sign-ups, and completed homes shown as tours.</td><td class="take">A weekly session as the low-cost first step, and annotated real projects (with permission).</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="src" data-reveal>All pages were opened and read during research, last on 22 Dec 2026. Their claims (case counts, prices) are their own and not checked. We copy the approach, not their wording.</p>
+  </div>
+</section>
+
+<!-- Strategy -->
+<section class="block" id="strategy">
+  <div class="wrap">
+    <span class="kicker" data-reveal>4 · The new strategy</span>
+    <h2 data-split>Trust first. <em>Then one easy step.</em></h2>
+    <p class="lede" data-reveal>All three prototypes follow the same six rules. Only the audience and the main animation change.</p>
+    <div class="pillars">
+      <article class="pillar" data-n="1" data-reveal><h3>A premium private practice</h3><p>Two named experts and a calm, high-end feel. No price lists or discount banners, and nothing that looks like a call centre.</p></article>
+      <article class="pillar" data-n="2" data-reveal style="--d:.08s"><h3>Start with what's right</h3><p>Their method shown as <b>Keep · Enhance · Correct</b>. It removes the biggest fear: that Vaastu means breaking walls.</p></article>
+      <article class="pillar" data-n="3" data-reveal style="--d:.16s"><h3>Real proof only</h3><p>Real site-visit photos, client logos, Google reviews, the Rashtriya Ratna plaque and press. No invented numbers.</p></article>
+      <article class="pillar" data-n="4" data-reveal><h3>Animations that explain</h3><p>Every big animation teaches something: sunlight moving through a home, a pen reading a showroom plan, cards turning into questions.</p></article>
+      <article class="pillar" data-n="5" data-reveal style="--d:.08s"><h3>One main action</h3><p>WhatsApp the Jains, call, or ask for a callback. It is visible on every screen and pre-written for the visitor's situation.</p></article>
+      <article class="pillar" data-n="6" data-reveal style="--d:.16s"><h3>A ladder, not a wall</h3><p>Small first steps for people who are not ready yet, each one leading up to the full consultation.</p></article>
+    </div>
+    <div class="kec" data-reveal><span class="k">Keep what works</span><span class="e">Enhance what helps</span><span class="c">Correct only what must change</span></div>
+    <ol class="ladder" data-reveal>
+      <li><b>Weekly session</b><span>One question, answered in a group. The easiest yes.</span></li>
+      <li><b>One-to-one reading</b><span>Astrology, numerology or tarot for one question.</span></li>
+      <li><b>Home or business consultation</b><span>The core project, from one room to a full factory.</span></li>
+      <li><b>Courses</b><span>For those who want to learn it themselves.</span></li>
+    </ol>
+  </div>
+</section>
+
+<!-- Prototypes -->
+<section class="block" id="prototypes">
+  <div class="wrap">
+    <span class="kicker" data-reveal>5 · Three prototypes</span>
+    <h2 data-split>Three routes. <em>Each one ends in a conversation.</em></h2>
+    <p class="lede" data-reveal>Each is a complete, clickable homepage. Open them on a phone too, because most visitors will arrive that way. The forms are demos and send nothing.</p>
+    <div class="protos">
+      <a class="proto p1" href="private/" data-reveal>
+        <div class="shot"><img src="img/couple.webp" alt="" loading="lazy"><span class="num">01</span></div>
+        <div class="body">
+          <span class="for">For high-value homes and families</span>
+          <h3>The Private Consultation</h3>
+          <dl>
+            <dt>Feel</dt><dd>Night maroon, ivory and brass, like a private practice.</dd>
+            <dt>Big moment</dt><dd>"Follow the sun": as you scroll, the sun moves across a real room from 7 AM to 6 PM and marks what to keep, enhance and correct.</dd>
+            <dt>Proof</dt><dd>Real visit photos, client logos, review quotes, the award plaque and press.</dd>
+            <dt>Main action</dt><dd>Request a private consultation · WhatsApp the Jains.</dd>
+          </dl>
+          <span class="btn gold open">Open prototype 01</span>
+        </div>
+      </a>
+      <a class="proto p2" href="business/" data-reveal>
+        <div class="shot"><img src="img/visit-2.webp" alt="" loading="lazy"><span class="num">02</span></div>
+        <div class="body">
+          <span class="for">For shops, showrooms, offices and factories</span>
+          <h3>Business &amp; Property</h3>
+          <dl>
+            <dt>Feel</dt><dd>Blueprint navy and paper, with a red pen.</dd>
+            <dt>Big moment</dt><dd>A pen draws a showroom plan as you scroll, a compass reading settles, the 16 zones appear, and red notes show what to keep and what to move.</dd>
+            <dt>Proof</dt><dd>Client logo band, real site-visit photos and quotes from business owners.</dd>
+            <dt>Main action</dt><dd>"Are you facing this?" cards that open a pre-written WhatsApp message, plus a project form.</dd>
+          </dl>
+          <span class="btn gold open">Open prototype 02</span>
+        </div>
+      </a>
+      <a class="proto p3" href="masterclass/" data-reveal>
+        <div class="shot"><img src="img/class-plan-1.webp" alt="" loading="lazy"><span class="num">03</span></div>
+        <div class="body">
+          <span class="for">For first-timers and the curious</span>
+          <h3>Weekly Masterclass</h3>
+          <dl>
+            <dt>Feel</dt><dd>Teal, saffron and rose. Warm, like a classroom.</dd>
+            <dt>Big moment</dt><dd>Ten question cards dealt from a pile that flip when tapped, a mobile number reducer, and a live watch.</dd>
+            <dt>Proof</dt><dd>Real class photos, the two hosts and student voices.</dd>
+            <dt>Main action</dt><dd>Reserve a seat · Book a free first call. Then the ladder up to a consultation.</dd>
+          </dl>
+          <span class="btn gold open">Open prototype 03</span>
+        </div>
+      </a>
+    </div>
+    <p class="note" data-reveal><b>How they fit together:</b> they can be three separate sites, or one site where 01 is the homepage and 02 and 03 become the Business and Weekly Session pages. The shared parts (services, WhatsApp bar, form, reviews) already work the same in all three.</p>
+  </div>
+</section>
+
+<!-- Confirm -->
+<section class="block" id="confirm">
+  <div class="wrap">
+    <span class="kicker" data-reveal>6 · To confirm with the client before launch</span>
+    <h2 data-split>Nothing goes live <em>until these are checked.</em></h2>
+    <ul class="confirm" data-reveal>
+      <li>Years of experience: the profile says 17, 18 and 20 in different places. The prototypes use only "since 2004".</li>
+      <li>Exact name, year and organiser of the Rashtriya Ratna award.</li>
+      <li>Permission to show each client logo, visit photo and review by name.</li>
+      <li>Whether "without demolition, where possible" is how they want to say it.</li>
+      <li>Weekly session: day, time, fee, online or in person, and languages. The page says "date to be announced" until confirmed.</li>
+      <li>Which number gets WhatsApp messages and calls, and who replies.</li>
+      <li>Whether a one-hour callback is realistic, before we promise it anywhere.</li>
+      <li>Where form leads should go (WhatsApp, email or a sheet) and the privacy wording.</li>
+      <li>The second half of the meeting recording (29:30 to the end) is not transcribed yet. It may change priorities.</li>
+      <li>No prices on the site, and the public bank details removed.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>Prototypes for discussion · not the live site · not indexed by search engines</span>
+    <nav class="versions" aria-label="Prototypes"><a href="./" aria-current="page">Strategy</a><a href="private/">01 Private</a><a href="business/">02 Business</a><a href="masterclass/">03 Masterclass</a></nav>
+  </div>
+</footer>
+
+<script src="shared/art.js"></script>
+<script src="shared/motion.js"></script>
+<script>
+  // Swing the compass needle once it has been drawn by art.js.
+  (function () {
+    var V = window.VAASTU, svg = document.querySelector('.cmp svg');
+    if (V && V.compass && svg) V.compass(svg, 0);
+  })();
+</script>
+</body>
+</html>

@@ -1,0 +1,25 @@
+import './chooser.css';
+export const metadata={
+ title:"Vaastu For Happy Life | Three homepage previews",
+ description:"Choose a homepage to explore the founders, visit an interactive home or start with a personal question.",
+ openGraph:{title:"Vaastu For Happy Life · Website previews",description:"Explore all three homepage designs.",images:["https://segysoldier.github.io/vastu/preview/logo.webp"]}
+};
+const versions=[
+ ["founders","Meet the founders","Start with the people, their experience and client reviews.","/founders.webp"],
+ ["visit","Explore a 3D home","Tap a room to see a Vaastu suggestion in action.","/rooms-0.webp"],
+ ["explore","Start with a question","Choose a personal concern and see how a first call could begin.","/services/1.webp"]
+];
+export default function Compare(){
+ return <main className="compare">
+ <img width="106" height="85" src="/logo.webp" alt="Vaastu For Happy Life"/>
+ <h1>Three ways to <em>begin</em></h1>
+ <p>Choose a homepage to explore. Use “All versions” to come back.</p>
+ <div>{versions.map(([slug,title,description,img],i)=>
+ <a href={"/vastu/preview/"+slug+"/"} key={slug}>
+  <img src={img} alt=""/>
+  <span><small>Prototype 0{i+1}</small><h2>{title}</h2><p>{description}</p></span>
+  <b aria-hidden="true">↗</b>
+ </a>)}</div>
+ <small>Design preview · Forms do not book calls. Phone and WhatsApp links are active.</small>
+ </main>
+}
